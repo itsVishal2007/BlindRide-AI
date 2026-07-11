@@ -1,0 +1,216 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "BlindRide",
+  "@appTitle": {
+    "description": "The application title shown in the OS task switcher"
+  },
+
+  "splashTagline": "Your ride, on time, every time.",
+  "@splashTagline": {
+    "description": "Tagline shown on the splash screen"
+  },
+
+  "homeGreeting": "Hello, {name}!",
+  "@homeGreeting": {
+    "description": "Greeting shown on the home screen",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Arun"
+      }
+    }
+  },
+
+  "homeWhereTo": "Where would you like to go?",
+  "@homeWhereTo": {
+    "description": "Prompt asking the rider for a destination"
+  },
+
+  "homeSearchDestination": "Search destination",
+  "@homeSearchDestination": {
+    "description": "Hint text for the destination search field"
+  },
+
+  "homeBookRide": "Book a ride",
+  "@homeBookRide": {
+    "description": "Primary call-to-action button label"
+  },
+
+  "homeRecentRides": "Recent rides",
+  "@homeRecentRides": {
+    "description": "Section title for recent ride history"
+  },
+
+  "homeNoRecentRides": "You have no recent rides yet.",
+  "@homeNoRecentRides": {
+    "description": "Empty state message when there is no ride history"
+  },
+
+  "homeWelcomeSpoken": "Home screen. Book a ride, view your rides, emergency S O S, speak instructions, or settings.",
+  "@homeWelcomeSpoken": {
+    "description": "Spoken announcement when the home screen opens"
+  },
+
+  "homeCardBookRide": "Book Ride",
+  "@homeCardBookRide": { "description": "Home screen card label" },
+  "homeCardBookRideHint": "Double tap to book a new ride",
+  "@homeCardBookRideHint": { "description": "Accessibility hint for the Book Ride card" },
+
+  "homeCardMyRides": "My Rides",
+  "@homeCardMyRides": { "description": "Home screen card label" },
+  "homeCardMyRidesHint": "Double tap to view your ride history",
+  "@homeCardMyRidesHint": { "description": "Accessibility hint for the My Rides card" },
+
+  "homeCardSos": "Emergency SOS",
+  "@homeCardSos": { "description": "Home screen card label" },
+  "homeCardSosHint": "Double tap to send an emergency alert",
+  "@homeCardSosHint": { "description": "Accessibility hint for the Emergency SOS card" },
+
+  "homeCardSpeakInstructions": "Speak Instructions",
+  "@homeCardSpeakInstructions": { "description": "Home screen card label" },
+  "homeCardSpeakInstructionsHint": "Double tap to hear how to use this app",
+  "@homeCardSpeakInstructionsHint": { "description": "Accessibility hint for the Speak Instructions card" },
+
+  "homeCardSettings": "Settings",
+  "@homeCardSettings": { "description": "Home screen card label" },
+  "homeCardSettingsHint": "Double tap to open language and accessibility settings",
+  "@homeCardSettingsHint": { "description": "Accessibility hint for the Settings card" },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the home tab"
+  },
+
+  "navRides": "Rides",
+  "@navRides": {
+    "description": "Bottom navigation label for the rides tab"
+  },
+
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation label for the profile tab"
+  },
+
+  "authLoginTitle": "Welcome back",
+  "@authLoginTitle": {
+    "description": "Title shown on the login screen"
+  },
+
+  "authLoginSubtitle": "Log in to continue booking rides.",
+  "@authLoginSubtitle": {
+    "description": "Subtitle shown on the login screen"
+  },
+
+  "authPhoneLabel": "Phone number",
+  "@authPhoneLabel": {
+    "description": "Label for the phone number field"
+  },
+
+  "authContinue": "Continue",
+  "@authContinue": {
+    "description": "Continue button label on auth screens"
+  },
+
+  "authVoicePrompt": "Say or type your 10 digit phone number, then tap continue.",
+  "@authVoicePrompt": { "description": "Spoken prompt on the voice login screen" },
+
+  "authMicIdle": "Tap the microphone to speak your phone number",
+  "@authMicIdle": { "description": "Label shown/spoken when the mic is idle" },
+
+  "authMicListening": "Listening... speak your phone number now",
+  "@authMicListening": { "description": "Label shown/spoken while the mic is listening" },
+
+  "authMicUnavailable": "Voice input is not available on this device. Please type your phone number.",
+  "@authMicUnavailable": { "description": "Spoken message when speech recognition is unavailable" },
+
+  "authPhoneInvalid": "Please enter a valid 10 digit Indian mobile number.",
+  "@authPhoneInvalid": { "description": "Spoken/shown message for an invalid phone number" },
+
+  "otpTitle": "Verify your number",
+  "@otpTitle": { "description": "App bar title on the OTP screen" },
+
+  "otpSubtitle": "Enter the 6 digit code sent to {phone}",
+  "@otpSubtitle": {
+    "description": "Subtitle on the OTP screen",
+    "placeholders": {
+      "phone": { "type": "String", "example": "9876543210" }
+    }
+  },
+
+  "otpDemoModeNotice": "Demo mode: Firebase is not configured yet. Use code 123456.",
+  "@otpDemoModeNotice": { "description": "Notice shown when running without Firebase" },
+
+  "otpBoxesSemanticLabel": "6 digit one time password entry",
+  "@otpBoxesSemanticLabel": { "description": "Accessibility label for the group of OTP boxes" },
+
+  "otpVerify": "Verify",
+  "@otpVerify": { "description": "Verify button label on the OTP screen" },
+
+  "otpIncomplete": "Please enter all 6 digits.",
+  "@otpIncomplete": { "description": "Validation message for an incomplete OTP" },
+
+  "otpIncorrect": "Incorrect code. Please try again.",
+  "@otpIncorrect": { "description": "Message shown/spoken when OTP verification fails" },
+
+  "otpSuccessSpoken": "Verified successfully. Opening your home screen.",
+  "@otpSuccessSpoken": { "description": "Spoken message on successful OTP verification" },
+
+  "bookRideTitle": "Book a ride",
+  "@bookRideTitle": { "description": "App bar title on the book ride screen" },
+  "bookRideSubtitle": "Say or type where you would like to go.",
+  "@bookRideSubtitle": { "description": "Spoken/shown prompt on the book ride screen" },
+  "bookRideDestinationLabel": "Destination",
+  "@bookRideDestinationLabel": { "description": "Label for the destination field" },
+  "bookRideConfirm": "Confirm ride",
+  "@bookRideConfirm": { "description": "Confirm button label on the book ride screen" },
+  "bookRideConfirmedSpoken": "Searching for a nearby driver for your ride.",
+  "@bookRideConfirmedSpoken": { "description": "Spoken confirmation after requesting a ride" },
+
+  "sosTitle": "Emergency SOS",
+  "@sosTitle": { "description": "App bar title on the emergency SOS screen" },
+  "sosSubtitle": "Tap the large red button to alert your emergency contacts and BlindRide support.",
+  "@sosSubtitle": { "description": "Spoken/shown instruction on the SOS screen" },
+  "sosButtonLabel": "Send emergency alert",
+  "@sosButtonLabel": { "description": "Accessibility label for the SOS button" },
+  "sosConfirmSpoken": "Emergency alert sent. Help is on the way.",
+  "@sosConfirmSpoken": { "description": "Spoken confirmation after sending an SOS alert" },
+  "sosCancel": "Cancel",
+  "@sosCancel": { "description": "Cancel button label on the SOS screen" },
+
+  "settingsTitle": "Settings",
+  "@settingsTitle": { "description": "App bar title on the settings screen" },
+  "settingsLanguageSection": "Language / மொழி",
+  "@settingsLanguageSection": { "description": "Section title for the language switcher" },
+  "settingsHighContrast": "High contrast mode",
+  "@settingsHighContrast": { "description": "Label for the high contrast toggle" },
+  "settingsReplayInstructions": "Replay app instructions",
+  "@settingsReplayInstructions": { "description": "Label for the replay instructions list item" },
+  "settingsReplayFullSpoken": "BlindRide lets you book a ride, view your rides, send an emergency alert, and change settings, all from the home screen. Tap any card to hear it and open it.",
+  "@settingsReplayFullSpoken": { "description": "Full spoken instructions replayed from Speak Instructions or Settings" },
+
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+
+  "commonLoading": "Loading...",
+  "@commonLoading": {
+    "description": "Generic loading message"
+  },
+
+  "commonReplayInstructions": "Replay instructions",
+  "@commonReplayInstructions": {
+    "description": "Generic label for a button that replays a spoken instruction"
+  },
+
+  "firebaseNotConfigured": "Firebase is not configured yet. Add your project keys via --dart-define to enable live data.",
+  "@firebaseNotConfigured": {
+    "description": "Message shown when Firebase environment variables are missing"
+  }
+}
