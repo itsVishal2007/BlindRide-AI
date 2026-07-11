@@ -1,0 +1,23 @@
+{
+  "@@locale": "ta",
+
+  "appTitle": "BlindRide",
+  "splashTagline": "உங்கள் பயணம், சரியான நேரத்தில், எப்போதும்.",
+  "homeGreeting": "வணக்கம், {name}!",
+  "homeWhereTo": "நீங்கள் எங்கு செல்ல விரும்புகிறீர்கள்?",
+  "homeSearchDestination": "இலக்கைத் தேடுங்கள்",
+  "homeBookRide": "பயணத்தை பதிவு செய்யுங்கள்",
+  "homeRecentRides": "சமீபத்திய பயணங்கள்",
+  "homeNoRecentRides": "உங்களுக்கு இதுவரை சமீபத்திய பயணங்கள் இல்லை.",
+  "navHome": "முகப்பு",
+  "navRides": "பயணங்கள்",
+  "navProfile": "சுயவிவரம்",
+  "authLoginTitle": "மீண்டும் வரவேற்கிறோம்",
+  "authLoginSubtitle": "பயணங்களைத் தொடர்ந்து பதிவு செய்ய உள்நுழையவும்.",
+  "authPhoneLabel": "தொலைபேசி எண்",
+  "authContinue": "தொடரவும்",
+  "commonRetry": "மீண்டும் முயற்சிக்கவும்",
+  "commonCancel": "ரத்து செய்",
+  "commonLoading": "ஏற்றுகிறது...",
+  "firebaseNotConfigured": "Firebase இன்னும் கட்டமைக்கப்படவில்லை. நேரடித் தரவைப் பெற --dart-define மூலம் உங்கள் திட்ட விசைகளைச் சேர்க்கவும்."
+}

@@ -1,0 +1,104 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "BlindRide",
+  "@appTitle": {
+    "description": "The application title shown in the OS task switcher"
+  },
+
+  "splashTagline": "Your ride, on time, every time.",
+  "@splashTagline": {
+    "description": "Tagline shown on the splash screen"
+  },
+
+  "homeGreeting": "Hello, {name}!",
+  "@homeGreeting": {
+    "description": "Greeting shown on the home screen",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Arun"
+      }
+    }
+  },
+
+  "homeWhereTo": "Where would you like to go?",
+  "@homeWhereTo": {
+    "description": "Prompt asking the rider for a destination"
+  },
+
+  "homeSearchDestination": "Search destination",
+  "@homeSearchDestination": {
+    "description": "Hint text for the destination search field"
+  },
+
+  "homeBookRide": "Book a ride",
+  "@homeBookRide": {
+    "description": "Primary call-to-action button label"
+  },
+
+  "homeRecentRides": "Recent rides",
+  "@homeRecentRides": {
+    "description": "Section title for recent ride history"
+  },
+
+  "homeNoRecentRides": "You have no recent rides yet.",
+  "@homeNoRecentRides": {
+    "description": "Empty state message when there is no ride history"
+  },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the home tab"
+  },
+
+  "navRides": "Rides",
+  "@navRides": {
+    "description": "Bottom navigation label for the rides tab"
+  },
+
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation label for the profile tab"
+  },
+
+  "authLoginTitle": "Welcome back",
+  "@authLoginTitle": {
+    "description": "Title shown on the login screen"
+  },
+
+  "authLoginSubtitle": "Log in to continue booking rides.",
+  "@authLoginSubtitle": {
+    "description": "Subtitle shown on the login screen"
+  },
+
+  "authPhoneLabel": "Phone number",
+  "@authPhoneLabel": {
+    "description": "Label for the phone number field"
+  },
+
+  "authContinue": "Continue",
+  "@authContinue": {
+    "description": "Continue button label on auth screens"
+  },
+
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+
+  "commonLoading": "Loading...",
+  "@commonLoading": {
+    "description": "Generic loading message"
+  },
+
+  "firebaseNotConfigured": "Firebase is not configured yet. Add your project keys via --dart-define to enable live data.",
+  "@firebaseNotConfigured": {
+    "description": "Message shown when Firebase environment variables are missing"
+  }
+}
